@@ -1,0 +1,3 @@
+5,DrAli,Cardiology,03001234567,khadija,1500
+1,Ahmed,Cardiology,03001234567,doc123,2000
+7,khadija,DENTIST,04328765432,hello,4000
